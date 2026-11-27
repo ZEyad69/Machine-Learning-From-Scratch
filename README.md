@@ -1,83 +1,133 @@
 # Machine Learning From Scratch
 
-A practical learning repository documenting my journey through Machine Learning, based on **Andrew Ng's Machine Learning Specialization**.
+A structured learning repository documenting my journey through **Machine Learning**, with a focus on understanding the mathematical foundations of algorithms and implementing their core concepts using Python and NumPy.
 
-The purpose of this repository is to understand the mathematical foundations of Machine Learning algorithms and implement their core concepts using Python.
+This repository follows the learning path of Andrew Ng's **Machine Learning Specialization**, starting with the course *Supervised Machine Learning: Regression and Classification*.
 
-## Course
+The main objective is to move beyond simply using machine learning libraries: understand how algorithms work, implement their underlying mathematics, and explore their behavior through practical examples and experiments.
 
-**Supervised Machine Learning: Regression and Classification**
-
-## Repository Contents
+## Learning Roadmap
 
 ### 01. Linear Regression
 
-This notebook covers Linear Regression concepts and their practical implementation in a structured learning approach.
+[View Notebook](01_Linear_Regression/Linear_Regression.ipynb)
 
-**Topics Covered:**
-- **Definition:** Understanding what Linear Regression is.
-- **When to Use:** Identifying problems where Linear Regression is appropriate.
-- **How It Works:** Understanding how the algorithm makes predictions.
-- **Mathematical Equations:** Studying the model equation, cost function, and gradients.
-- **Implementation:** Building reusable Python functions for prediction, cost calculation, gradient computation, and Gradient Descent.
-- **Multiple Linear Regression:** Extending the model to work with multiple features.
-- **Feature Scaling:** Applying Z-score normalization.
-- **Polynomial Regression:** Modeling nonlinear relationships using polynomial features.
-- **Learning Rate and Convergence:** Understanding how the learning rate affects training.
-- **Model Evaluation:** Evaluating predictions using MSE, RMSE, and R-squared.
-- **Practical Application:** Using an AI prompt to build a complete Linear Regression implementation.
+Exploring regression fundamentals and the optimization techniques behind linear models.
+
+**Topics covered:**
+- Linear Regression intuition and mathematical formulation
+- Model representation and prediction
+- Cost function and gradient computation
+- Gradient Descent
+- Multiple Linear Regression
+- Feature Scaling and Z-score Normalization
+- Polynomial Regression
+- Learning Rate and Convergence
+- Model Evaluation: MSE, RMSE, and R-squared
 
 ### 02. Logistic Regression
 
-This notebook covers Logistic Regression, classification, and techniques for improving model generalization.
+[View Notebook](02_Logistic_Regression/Logistic_Regression.ipynb)
 
-**Topics Covered:**
-- **Definition:** Understanding Logistic Regression and classification.
-- **When to Use:** Identifying binary classification problems.
-- **How It Works:** Understanding how the model predicts probabilities.
-- **Sigmoid Function:** Converting model outputs into probabilities.
-- **Cost Function:** Understanding the Logistic Regression loss function.
-- **Gradient Descent:** Computing gradients and updating model parameters.
-- **Decision Boundary:** Understanding how the model separates classes.
-- **Overfitting:** Understanding why models may fail to generalize.
-- **Underfitting vs. Overfitting:** Comparing different model behaviors.
-- **Training Error vs. Test Error:** Evaluating model performance on training and unseen data.
-- **Regularization (L2):** Reducing overfitting by penalizing large weights.
-- **Choosing the Regularization Parameter:** Understanding how lambda affects model complexity.
-- **Practical Application:** Using an AI prompt to build a complete Logistic Regression implementation.
+Understanding binary classification and how logistic models estimate probabilities and make predictions.
 
-## Notebook Structure
+**Topics covered:**
+- Classification fundamentals
+- Logistic Regression and the Sigmoid Function
+- Decision Boundary
+- Logistic Regression Cost Function
+- Gradient Descent for Classification
+- Underfitting and Overfitting
+- Training Error vs. Test Error
+- L2 Regularization
+- Regularization Parameter Selection
 
-Each main algorithm follows a consistent structure:
+## Repository Structure
 
-1. Definition
-2. When to Use
-3. How It Works
-4. Mathematical Equations
-5. Parameters Explanation
-6. Advantages and Disadvantages
-7. Python Implementation
-8. Practical AI Prompt
+```text
+Machine-Learning-From-Scratch/
+│
+├── 01_Linear_Regression/
+│   └── Linear_Regression.ipynb
+│
+├── 02_Logistic_Regression/
+│   └── Logistic_Regression.ipynb
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
 ## Technologies
 
-- Python
-- NumPy
-- Matplotlib
-- Jupyter Notebook
+- **Python** — Core programming language
+- **NumPy** — Numerical computing and algorithm implementation
+- **Matplotlib** — Data visualization
+- **Pandas** — Data manipulation
+- **Scikit-learn** — Supporting machine learning tools and comparisons
+- **Jupyter Notebook** — Interactive learning and experimentation
 
-## Project Goal
+## Getting Started
 
-The goal is not just to learn how to use Machine Learning algorithms, but to understand the mathematics behind them, implement their core functionality, and build a practical reference that can be revisited and expanded throughout my Machine Learning journey.
+### 1. Clone the Repository
 
-## Project Status
+```bash
+git clone https://github.com/ZEyad69/Machine-Learning-From-Scratch.git
+cd Machine-Learning-From-Scratch
+```
 
-Completed the first course of the Machine Learning Specialization:
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate it:
+
+**Windows**
+```bash
+.venv\Scripts\activate
+```
+
+**Linux / macOS**
+```bash
+source .venv/bin/activate
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open the notebook you want to explore and run its cells.
+
+## Learning Approach
+
+The notebooks are organized to support a gradual understanding of each algorithm:
+
+1. **Conceptual Understanding** — Build intuition about the problem and the algorithm.
+2. **Mathematical Foundations** — Explore the equations, cost functions, and optimization methods.
+3. **Implementation** — Translate the mathematical concepts into Python code.
+4. **Practical Exploration** — Experiment with examples, parameters, and visualizations.
+5. **Evaluation** — Understand model behavior, performance, and limitations.
+
+The focus is on learning through implementation and experimentation rather than relying entirely on pre-built machine learning functions.
+
+## Progress
+
+Currently documenting the concepts and implementations from the first course of Andrew Ng's Machine Learning Specialization:
 
 **Supervised Machine Learning: Regression and Classification**
 
-More topics will be added as I progress through the specialization.
+More notebooks and topics will be added as I progress through the specialization.
 
 ---
 
-*Learning Machine Learning by understanding the math, implementing the algorithms, and applying the concepts.*
+*Understand the mathematics. Implement the algorithms. Learn by experimenting.*
