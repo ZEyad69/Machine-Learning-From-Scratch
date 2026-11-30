@@ -1,22 +1,12 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_White.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_Black.png">
-    <img src="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_Black.png" width="420" alt="ZRAVEN — THINK. DESIGN. BUILD.">
-  </picture>
-</p>
-
-<p align="center"><strong>AN ENGINEERING PROJECT BY ZRAVEN</strong></p>
-
----
-
 # Machine Learning From Scratch
 
-A structured learning repository documenting my journey through **Machine Learning**, with a focus on understanding the mathematical foundations of algorithms and implementing their core concepts using Python and NumPy.
+**A learning project by Zeyad Bakr**
 
-This repository follows the learning path of Andrew Ng's **Machine Learning Specialization**, starting with the course *Supervised Machine Learning: Regression and Classification*.
+A structured learning repository documenting my journey through
+Machine Learning, with a focus on understanding the mathematical
+foundations of algorithms and implementing their core concepts using
+Python and NumPy.
 
-The main objective is to move beyond simply using machine learning libraries: understand how algorithms work, implement their underlying mathematics, and explore their behavior through practical examples and experiments.
 
 ## Learning Roadmap
 
