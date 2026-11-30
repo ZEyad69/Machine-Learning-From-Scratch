@@ -7,7 +7,6 @@ Machine Learning, with a focus on understanding the mathematical
 foundations of algorithms and implementing their core concepts using
 Python and NumPy.
 
-
 ## Learning Roadmap
 
 ### 01. Linear Regression
