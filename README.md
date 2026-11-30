@@ -135,8 +135,9 @@ More notebooks and topics will be added as I progress through the specialization
 *Understand the mathematics. Implement the algorithms. Learn by experimenting.*
 
 ---
+---
 
 <p align="center">
-  <strong>Built by Zeyad Bakr</strong><br>
-  <a href="https://github.com/ZEyad69">ZRAVEN</a> · THINK. DESIGN. BUILD.
-</p>
+  <strong>Maintained by Zeyad Bakr</strong><br>
+  <a href="https://github.com/ZEyad69">GitHub Profile</a>
+</p> 
